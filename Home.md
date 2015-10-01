@@ -1,6 +1,7 @@
 Welcome to the sphinxcontrib-ros wiki!
 
 - [ ] warningがでているのを消す
+- [ ] ----の対応
 - [ ] param-defaultの対応
 - [ ] doc書く
 - [ ] docビルドする
