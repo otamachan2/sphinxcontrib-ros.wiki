@@ -5,8 +5,9 @@ Welcome to the sphinxcontrib-ros wiki!
 - [ ] param-defaultの対応
 - [ ] doc書く
 - [ ] docビルドする
-- [ ] sphinxcontrib.ros
+- [ ] sphinxcontrib.rosの移行
 - [ ] pypiにいれる
-- [ ] sphinxros移行
+- [ ] sphinxrosの移行
 - [ ] slide仕上げる
-- [ ] slide移行
+- [ ] slideの移行
+- [ ] sphinxcontrib.rosのテスト書く
