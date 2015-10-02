@@ -2,7 +2,7 @@ Welcome to the sphinxcontrib-ros wiki!
 
 - [x] warningがでているのを消す
 - [x] ----の対応
-- [ ] param-defaultの対応
+- [x] param-defaultの対応
 - [ ] doc書く
 - [ ] docビルドする
 - [ ] flakeかける
