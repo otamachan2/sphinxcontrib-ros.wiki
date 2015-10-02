@@ -5,6 +5,8 @@ Welcome to the sphinxcontrib-ros wiki!
 - [ ] param-defaultの対応
 - [ ] doc書く
 - [ ] docビルドする
+- [ ] flakeかける
+- [ ] CIかける(flak/docビルド)
 - [ ] sphinxcontrib.rosの移行
 - [ ] pypiにいれる
 - [ ] sphinxrosの移行
